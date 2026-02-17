@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* This tells Tailwind to trigger 'dark:' classes when a parent has the 'dark' class */
